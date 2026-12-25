@@ -10,7 +10,7 @@ Every markdown file in the repository, and which one to open. Nothing else.
 |---|---|
 | **new to this repo** | [README](../README.md) → [ARCHITECTURE](ARCHITECTURE.md) |
 | **an AI agent, any task** | [AGENTS.md](../AGENTS.md): its §0 table routes onward by itself |
-| **using Claude Code efficiently** | [USING_CLAUDE](USING_CLAUDE.md): the commands, scripts and token habits |
+| **using AI coding agents efficiently** | [USING_CLAUDE](USING_CLAUDE.md): commands, scripts, token habits, and optional global tooling |
 | **starting a product from scratch** | [USING_CLAUDE §4](USING_CLAUDE.md): `/first-run`, then `/build-project` |
 | **briefing an agent** | [prompts/](../prompts/README.md): fill-in-the-blank templates per task type |
 | **adding a feature** | [AGENTS.md](../AGENTS.md) §3, the 17-step checklist |
@@ -36,7 +36,7 @@ Every markdown file in the repository, and which one to open. Nothing else.
 | [docs/NAVIGATION.md](NAVIGATION.md) | This page | A document is added, moved or renamed |
 | [CLAUDE.md](../CLAUDE.md) | What Claude Code reads every chat: token habits, how to work with the owner; imports `AGENTS.md` | A habit changes (stays under 90 lines) |
 | [docs/AGENT_REFERENCE.md](AGENT_REFERENCE.md) | Long-form detail behind `AGENTS.md`: validation tiers, errors, caching, bilingual data, templates, pipeline order, deliberate decisions, known gaps | A convention's detail changes |
-| [docs/USING_CLAUDE.md](USING_CLAUDE.md) | How to use every Claude Code piece in this repo: skills, scripts, rules, settings, habits | A skill, script or setting changes |
+| [docs/USING_CLAUDE.md](USING_CLAUDE.md) | How to use Claude Code, Codex, and Antigravity pieces in this repo plus optional global tooling | A skill, script or setting changes |
 | [docs/PROJECT_MAP.md](PROJECT_MAP.md) | Where things are; the features table | A feature or folder is added |
 | [docs/COMMANDS.md](COMMANDS.md) | Every command, script and the manual smoke test | A command or script changes |
 | [docs/DECISIONS.md](DECISIONS.md) | Durable decisions and why | A decision is made |
@@ -120,15 +120,15 @@ tests · Deliberate decisions · Common mistakes · Future Extensions (**not imp
 ## Conventions worth knowing
 
 **`README.md` and `AGENTS.md` stay at the repository root on purpose.** GitHub renders the root
-README as the landing page, and Claude Code, Codex and Cursor auto-discover `AGENTS.md` **only** at
-the root. Moving either into `docs/` would break how they are found.
+README as the landing page, and Claude Code, Codex, Antigravity and Cursor auto-discover
+`AGENTS.md` **only** at the root. Moving either into `docs/` would break how they are found.
 
 **Blueprints stay next to their project.** `src/Taxi.Domain/Domain_Layer_Blueprint.md` is visible
 the moment you open the Domain folder; in a shared `docs/` folder it would not be.
 
 **Section numbers are cross-references.** Documents point at each other as "Infrastructure §8" or
 "AGENT_REFERENCE.md §6". If you renumber a section, search the repository for the old reference
-(`grep -rn "§"`) and fix every one.
+(`rg -rn "§"`) and fix every one.
 
 **One owner per fact.** State a fact in one place and link to it from the rest:
 

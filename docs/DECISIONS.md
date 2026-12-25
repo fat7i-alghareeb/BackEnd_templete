@@ -33,3 +33,4 @@ for known gaps, §12.
 | `dotnet build` / `test` output is quietened by a hook | Fewer tokens per command | USING_CLAUDE §9 |
 | Whole-suite test runs only at the end of a feature | Smallest check first keeps feedback fast and cheap | CLAUDE.md |
 | Claude never commits or pushes unless asked | The owner decides what enters history | CLAUDE.md |
+| Optional global tooling stays outside the repo | `init-cbmignore`, `rtk`, `codebase-memory-mcp`, `context-mode`, `/ef-audit`, `/dotnet-review`, `/ef-migration-check`, `/handoff`/`/resume` work across Claude Code, Codex and Antigravity without bloating `AGENTS.md` or touching `.gitignore` | USING_CLAUDE §14 |

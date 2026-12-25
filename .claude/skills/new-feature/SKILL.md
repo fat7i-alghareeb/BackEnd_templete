@@ -21,7 +21,8 @@ disable-model-invocation: true
 6. Add the spec's rules: guards in the entity (before assignment) with a test for each; rules that
    span entities in the command handler; extra endpoints, a child collection or an event by copying
    `Driver` (`AGENTS.md` §0 names the blueprint section).
-7. `dotnet ef migrations add Add<Plural> -p src/Taxi.Infrastructure -s src/Taxi.Api`; read the file.
+7. `dotnet ef migrations add Add<Plural> -p src/Taxi.Infrastructure -s src/Taxi.Api`; read the file
+   (or run global `/ef-migration-check` if installed).
 8. Integration test: copy `tests/Taxi.Api.IntegrationTests/Features/CarsTests.cs`, cut it to the CRUD
    round trip, one validation failure and the RBAC check.
 9. `dotnet build Taxi_Server.slnx` → 0 warnings; run the new tests; then the whole suite **once**

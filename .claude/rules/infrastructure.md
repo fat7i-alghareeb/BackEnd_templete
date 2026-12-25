@@ -30,3 +30,4 @@ Copy `Data/Configurations/CarConfiguration.cs` and `DriverConfiguration.cs`.
 - Return `Result<T>` and Application DTOs outward — never `IdentityResult` or an EF type.
 
 Details only if needed: `src/Taxi.Infrastructure/Infrastructure_Layer_Blueprint.md` §6–§10.
+Global audits (when installed): `/ef-audit` (queries/indexes) and `/ef-migration-check` (migrations).

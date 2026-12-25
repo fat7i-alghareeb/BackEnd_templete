@@ -12,7 +12,7 @@ only the docs a row below sends you to.
 
 1. **What changed?** `git status --short` and `git diff --stat`. Name: new feature / new shared
    helper / new convention / new decision / new command or setting.
-2. **Leftovers.** `grep -rn "TODO-AR" src/` must find nothing. New keys exist in **both** `SharedResource`
+2. **Leftovers.** `rg -n "TODO-AR" src/` must find nothing. New keys exist in **both** `SharedResource`
    files. Every new `DbSet` is in `IAppDbContext`, `AppDbContext` and `TestAppDbContext`.
 3. **Duplicates.** For each new helper or DTO: `pwsh ./tool/catalog.ps1 <word>`. If it overlaps an
    existing one, do **not** merge on your own — one question to me (merge, add a parameter, or keep
@@ -34,5 +34,7 @@ only the docs a row below sends you to.
    preference of mine, a verified external fact with its URL. One fact per file.
 7. **Verify.** `dotnet build Taxi_Server.slnx` → 0 warnings; the new and changed tests, then the whole
    suite **once** (end of a feature; Docker needed); `npx markdownlint-cli2` if any `.md` changed.
+   If installed globally, run `/ef-audit`, `/ef-migration-check` (new migration) and `/dotnet-review`
+   on the diff before merging.
 8. **Report in five lines or fewer:** what you updated, what you skipped and why, the duplicate
    question if any, check results. Do not commit.

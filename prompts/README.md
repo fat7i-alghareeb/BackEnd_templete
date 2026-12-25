@@ -1,7 +1,9 @@
 # Prompts
 
 Fill-in-the-blank templates for briefing an AI agent on this codebase. They work with any agent
-that reads [AGENTS.md](../AGENTS.md) (Claude Code, Codex, Cursor, and similar).
+that reads [AGENTS.md](../AGENTS.md) (Claude Code, Codex, Antigravity, Cursor, and similar).
+When installed globally, pair these briefs with `/ef-audit`, `/dotnet-review`, `/ef-migration-check`
+and `/handoff` / `/resume`.
 
 [AGENTS.md](../AGENTS.md) teaches the agent *how this repo works*. These templates cover the other
 half: **what only you know**: the business rules, whether a field is bilingual, whether a list is

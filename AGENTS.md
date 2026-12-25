@@ -38,6 +38,8 @@ Read **only** the row that matches. Everything else stays closed.
 | Behaviour you cannot explain | [AGENT_REFERENCE §11, §12](docs/AGENT_REFERENCE.md); do not assume a bug |
 | Finding a file, a command, a past decision | [docs/PROJECT_MAP.md](docs/PROJECT_MAP.md), [docs/COMMANDS.md](docs/COMMANDS.md), [docs/DECISIONS.md](docs/DECISIONS.md) |
 | Setup, configuration keys, deployment | [README.md](README.md) |
+| EF Core query or migration audit (global) | `/ef-audit`, `/ef-migration-check`, `/dotnet-review` |
+| Search, heavy logs, cross-agent handoff | `init-cbmignore`, `rg`/`ast-grep`, `/handoff`, `/resume` |
 
 ---
 
@@ -185,6 +187,7 @@ dotnet test Taxi_Server.slnx                 # the whole suite: end of a feature
 npx markdownlint-cli2                        # if you touched any .md
 docker compose up -d postgres                # database only, for dotnet run
 dotnet run --project src/Taxi.Api            # http://localhost:5000, Swagger UI at /swagger
+init-cbmignore                               # optional local .cbmignore + .git/info/exclude
 ```
 
 Development sign-in: `admin@taxi.com` / `Admin123!` (role `Manager`). Full command list and the

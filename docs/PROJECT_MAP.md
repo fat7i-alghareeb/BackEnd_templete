@@ -13,7 +13,7 @@ Where things are. Read this instead of searching the tree.
 | `requests/` | `requests.http` (the API samples) and `car.png` (upload sample) |
 | `tool/` | `generate-feature.ps1`, `catalog.ps1`, `claude-dotnet-filter.ps1` |
 | `containers/` | Prometheus scrape config; Seq data directory |
-| `.claude/` | `settings.json`, `rules/` (per layer), `skills/` (slash commands) |
+| `.claude/` | `settings.json`, `rules/` (per layer), `skills/` (slash commands). Optional global: `dotnet-kit`, `token-engine`, `ui-engine` |
 | `.github/` | CI workflow, Dependabot, CODEOWNERS, PR template, Copilot pointer |
 | root | `AGENTS.md`, `CLAUDE.md`, `README.md`, `Taxi_Server.slnx`, compose files, `rename.ps1`, `.env.example`, `Directory.*.props` |
 

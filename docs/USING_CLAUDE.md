@@ -269,3 +269,22 @@ so the correction survives the end of the chat.
 | A claim in the docs looks wrong | Docs drift | Run `/finish`, or see [prompts/update-docs.md](../prompts/update-docs.md) |
 
 See also [TROUBLESHOOTING.md](TROUBLESHOOTING.md) for problems running the application.
+
+---
+
+## 14. Multi-agent & optional global tooling
+
+This template works cleanly with **Claude Code**, **Codex**, and **Antigravity** — all three start
+from [AGENTS.md](../AGENTS.md). When your machine has the optional global toolset installed
+(`token-engine`, `dotnet-kit`, `ui-engine`), these complement the repo scripts with zero idle token
+cost:
+
+| Tool / command | Purpose |
+|---|---|
+| `init-cbmignore` | Adds local `.cbmignore` and `.git/info/exclude` entries (leaves `.gitignore` untouched) |
+| `rg` / `fd` / `ast-grep` | Fast code lookup skipping `bin/`, `obj/`, `Migrations/`, `*.Designer.cs` |
+| `codebase-memory-mcp` / `context-mode` / `rtk` | Graph lookup, large-output isolation, and compressed shell output |
+| `/ef-audit` | Read-only EF Core query, N+1, tracking, pagination, concurrency and index audit |
+| `/dotnet-review` | Read-only ASP.NET Core / DI / async / auth / architecture review |
+| `/ef-migration-check` | Pre-merge migration safety audit (locks, destructive ops, `Down()` symmetry) |
+| `/handoff` · `/resume` | Continue a task cleanly across Antigravity, Codex, and Claude Code |

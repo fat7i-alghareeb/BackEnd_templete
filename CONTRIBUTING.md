@@ -67,10 +67,11 @@ change (read its SQL), no secrets, docs updated. CODEOWNERS requests review auto
 
 ## Working with an AI agent
 
-Use the templates in [prompts/](prompts/README.md). For Claude Code the repository ships slash
-commands and a feature generator: [docs/USING_CLAUDE.md](docs/USING_CLAUDE.md). Review agent
-output like any other change: run the checks above yourself and read the diff; do not accept
-"done" without build and test output.
+Use the templates in [prompts/](prompts/README.md). For Claude Code, Codex and Antigravity the
+repository ships `AGENTS.md`, slash commands and a feature generator (plus optional global tools
+such as `/ef-audit`, `/dotnet-review`, `/ef-migration-check` and `/handoff`):
+[docs/USING_CLAUDE.md](docs/USING_CLAUDE.md). Review agent output like any other change: run the
+checks above yourself and read the diff; do not accept "done" without build and test output.
 
 ## Reporting a security problem
 

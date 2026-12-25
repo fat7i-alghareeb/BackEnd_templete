@@ -33,3 +33,4 @@ Copy `Features/Cars/` (minimal), `Features/Drivers/` (cross-aggregate rule, even
 - Adding a `DbSet` means `IAppDbContext` **and** `tests/.../TestDoubles/TestAppDbContext.cs`.
 
 Details only if needed: `src/Taxi.Application/Application_Layer_Blueprint.md` §6–§9, §12.
+Global audits (when installed): `/ef-audit` (queries) and `/dotnet-review` (handlers/DI/async).

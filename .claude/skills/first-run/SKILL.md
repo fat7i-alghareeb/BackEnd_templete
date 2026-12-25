@@ -34,6 +34,7 @@ Do this once, in order. Be economical: read each file at most once.
    non-obvious decisions as auto-memory (one fact per file, with the reason) and in `docs/DECISIONS.md`.
 6. **Manual checklist for me** (print it, short): `/memory` shows memory on; `/context` shows
    `CLAUDE.md` and the rules loaded; `.claude/settings.local.json` for personal settings and
-   `CLAUDE.local.md` for private notes (both git-ignored).
+   `CLAUDE.local.md` for private notes (both git-ignored); optionally run `init-cbmignore` for
+   local `.cbmignore` + `.git/info/exclude` (never edits `.gitignore`).
 7. Finish with: what you changed, what is pending, and the first question for my next task (usually
    "run `/build-project`?"). Do not commit.

@@ -58,6 +58,18 @@ Every command and script worth knowing, in one place. Run from the repository ro
 
 Guide: [USING_CLAUDE.md](USING_CLAUDE.md).
 
+## Global AI & .NET tooling (optional)
+
+| Command | Use |
+|---|---|
+| `init-cbmignore` | Local `.cbmignore` + `.git/info/exclude` (never edits tracked `.gitignore`) |
+| `rg` / `fd` / `ast-grep` | Narrow code lookup skipping generated/build outputs |
+| `/ef-audit` | Read-only EF Core query, N+1, tracking, paging and index audit |
+| `/dotnet-review` | Read-only ASP.NET Core / DI / async / auth / layer review |
+| `/ef-migration-check` | Pre-merge EF migration lock, drop and `Down()` safety audit |
+| `/handoff` · `/resume` | Cross-agent session handoff (Antigravity, Codex, Claude Code) |
+| `web-ui-lint <path>` | Static UI/RTL/a11y linter when the repo includes Razor/Blazor/HTML views |
+
 ## Smoke test of a running API
 
 Use `requests/requests.http` or:

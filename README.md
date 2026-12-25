@@ -33,11 +33,13 @@
 <img src="docs/assets/stats.svg" alt="5 source projects, 5 pipeline stages, 2 languages, 17-step feature recipe, 7 Docker services, 7 error kinds" width="100%"/>
 
 > [!TIP]
-> **Working with an AI coding agent?** Point it at [AGENTS.md](AGENTS.md) first. It holds the hard
-> rules, a 17-step feature checklist that names the real file to copy at each step, and a routing
-> table to the per-layer blueprints. For Claude Code there are slash commands (`/first-run`,
-> `/build-project`, `/new-feature`, `/finish`) and a feature generator that writes ~25 files in one
-> command: see [docs/USING_CLAUDE.md](docs/USING_CLAUDE.md). Ready-made task briefs are in
+> **Working with an AI coding agent?** Point Claude Code, Codex, or Antigravity at
+> [AGENTS.md](AGENTS.md) first. It holds the hard rules, a 17-step feature checklist that names the
+> real file to copy at each step, and a routing table to the per-layer blueprints. For Claude Code
+> there are slash commands (`/first-run`, `/build-project`, `/new-feature`, `/finish`) and a feature
+> generator that writes ~25 files in one command; optional global skills add `/ef-audit`,
+> `/dotnet-review`, `/ef-migration-check`, `/handoff` and `/resume`: see
+> [docs/USING_CLAUDE.md](docs/USING_CLAUDE.md). Ready-made task briefs are in
 > [prompts/](prompts/README.md).
 
 ## ✨ Features
@@ -500,7 +502,7 @@ Dependabot opens grouped weekly updates for NuGet, GitHub Actions and the base i
 |:--|:--|
 | 🤖 [AGENTS.md](AGENTS.md) | you are adding a feature: hard rules and the 17-step checklist |
 | 🧭 [docs/NAVIGATION.md](docs/NAVIGATION.md) | you don't know which file to open |
-| 🤖 [docs/USING_CLAUDE.md](docs/USING_CLAUDE.md) | you use Claude Code: commands, scripts, token habits |
+| 🤖 [docs/USING_CLAUDE.md](docs/USING_CLAUDE.md) | you use Claude Code, Codex, or Antigravity: commands, scripts, token habits, global tooling |
 | 🩺 [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | something fails on first run |
 | 🤝 [CONTRIBUTING.md](CONTRIBUTING.md) | you want to contribute |
 | 🔒 [SECURITY.md](SECURITY.md) | you found a vulnerability |

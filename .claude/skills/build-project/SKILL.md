@@ -30,7 +30,7 @@ approval, then build feature by feature. Be economical: read each file at most o
 4. **Build in dependency order**, one feature at a time (a referenced entity first):
    1. `pwsh ./tool/catalog.ps1 <word>`; reuse what exists.
    2. `pwsh ./tool/generate-feature.ps1 <Name> -Fields "..."` (add `-HardDelete` if the spec says so).
-   3. Translate every `TODO-AR:` value in `SharedResource.ar.json` (grep for `TODO-AR`).
+   3. Translate every `TODO-AR:` value in `SharedResource.ar.json` (`rg -n "TODO-AR" src/`).
    4. Add the spec's business rules to the entity (guards before assignment) and its domain tests;
       cross-entity rules go in the command handler (copy `AssignDriverCar`); extra endpoints and
       events by copying `Driver`.

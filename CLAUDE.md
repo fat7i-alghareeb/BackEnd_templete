@@ -13,14 +13,14 @@ load on demand.
 - **Never re-read what you know.** A file you already read in this chat is not read again unless
   `git status` / `git diff` shows it changed. A fact in this file, `AGENTS.md` or memory is not
   looked up again. Read before you act, once.
-- **Read narrowly.** `grep` or a line range first; open a whole file only to edit it. Never read
-  generated files (`Migrations/*.Designer.cs`, `AppDbContextModelSnapshot.cs`, `bin/`, `obj/`);
-  settings block it.
+- **Read narrowly.** `rg`, `fd`, `ast-grep`, or a line range first (`codebase-memory-mcp` for
+  structure/callers); open a whole file only to edit it. Never read generated files
+  (`Migrations/*.Designer.cs`, `AppDbContextModelSnapshot.cs`, `bin/`, `obj/`); settings block it.
 - **Details load on demand.** Layer rules in `.claude/rules/` load themselves when you touch that
   layer. The blueprints (`src/*/…_Layer_Blueprint.md`) and `docs/AGENT_REFERENCE.md` are read only
   for the one section the `AGENTS.md` §0 table names, never swept.
-- **Delegate noise.** Wide exploration, long logs and long test output go to a subagent; only its
-  summary comes back.
+- **Delegate noise.** Wide exploration, long logs and long test output go to a subagent
+  (`scout`/`auditor`) or `context-mode`; only its summary comes back. `rtk` trims shell output.
 - **Pick the model once, at the start.** Default: Sonnet, medium effort. Opus / high effort only for
   architecture or a hard bug. Do not switch mid-task (a switch rebuilds the cache).
 - **One task per chat.** When a task is done and the next is unrelated, say so and suggest
@@ -42,7 +42,8 @@ load on demand.
 - **Duplicates are my decision.** Two near-duplicates, or about to write a second copy → ask me
   (merge / add a parameter / keep both) with options; never silently duplicate or refactor shared code.
 - **When a feature is done** (not for a bug fix) run `/finish` yourself: it updates only the docs
-  that changed, `CODE_STYLE.md` and memory, then reports in five lines.
+  that changed, `CODE_STYLE.md` and memory, then reports in five lines. Global slash skills (when
+  installed): `/ef-audit`, `/dotnet-review`, `/ef-migration-check`, `/handoff`, `/resume`.
 
 ## Memory
 
